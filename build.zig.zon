@@ -1,0 +1,22 @@
+.{
+    .name = .lantern,
+    .version = "0.1.0",
+    .fingerprint = 0x2992851737ec662a,
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        // official libghostty-vt 1.0.1 release (ABI-stable C library; we use
+        // its Zig module, which exposes the full terminal API lantern needs)
+        .ghostty = .{
+            .url = "https://release.files.ghostty.org/libghostty-vt/1.0.1/libghostty-vt-1.0.1.tar.gz",
+            .hash = "ghostty-1.4.1-dev-5UdBC7mPUgFIzAVXNJOixiryPYogwYwnmN0zZWud4iSr",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "test",
+        "bench",
+        "vendor",
+    },
+}
